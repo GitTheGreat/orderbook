@@ -1,0 +1,27 @@
+ACCEPTED id=1 side=SELL price=101 qty=5
+RESTING id=1 price=101 qty=5
+ACCEPTED id=2 side=SELL price=100 qty=3
+RESTING id=2 price=100 qty=3
+ACCEPTED id=3 side=SELL price=100 qty=4
+RESTING id=3 price=100 qty=4
+ACCEPTED id=4 side=BUY price=99 qty=2
+RESTING id=4 price=99 qty=2
+ACCEPTED id=5 side=BUY price=101 qty=10
+TRADE buy=5 sell=2 price=100 qty=3
+FILLED id=2
+TRADE buy=5 sell=3 price=100 qty=4
+FILLED id=3
+TRADE buy=5 sell=1 price=101 qty=3
+FILLED id=5
+ASKS
+101: 2
+BIDS
+99: 2
+ACCEPTED id=6 side=SELL price=98 qty=3
+TRADE buy=4 sell=6 price=99 qty=2
+FILLED id=4
+RESTING id=6 price=98 qty=1
+ASKS
+98: 1
+101: 2
+BIDS

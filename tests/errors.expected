@@ -1,0 +1,15 @@
+REJECTED id=1 reason=bad_quantity
+REJECTED id=2 reason=bad_price
+ACCEPTED id=3 side=SELL price=100 qty=5
+RESTING id=3 price=100 qty=5
+REJECTED id=3 reason=duplicate_id
+ACCEPTED id=4 side=BUY price=100 qty=5
+TRADE buy=4 sell=3 price=100 qty=5
+FILLED id=3
+FILLED id=4
+REJECTED id=4 reason=duplicate_id
+REJECTED id=4 reason=unknown_id
+REJECTED id=3 reason=unknown_id
+UNKNOWN_COMMAND HELLO
+ASKS
+BIDS
